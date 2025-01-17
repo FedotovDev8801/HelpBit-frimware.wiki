@@ -2,4 +2,5 @@
 Welcome to the HelpBit-frimware wiki!
 
 ## Navigation
-Navigation is not ready yet!
+
+    [My Micro:bit](https://github.com/FedotovDev8801/HelpBit-frimware/wiki/My-Micro:bit)
